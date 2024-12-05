@@ -1,0 +1,1 @@
+Welcome to my OCD Tech guides buckaroo, welcome to the land of the free, the creme de la cream, whatever else I can make this seem cool with. I made this whole wiki thingie to let you not go insane when you set a phone, and let you be calm and in control.
